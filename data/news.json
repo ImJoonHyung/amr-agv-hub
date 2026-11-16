@@ -1,0 +1,345 @@
+[
+  {
+    "id": "n-20261115-dhl-ai-orchestration",
+    "date": "2026-11-15",
+    "section": "company",
+    "source": "Robotics & Automation News",
+    "summary": "AMR을 포장 설비·WMS와 엮는 적용 사례를 포함해 AI 기반 로봇과 오케스트레이션 소프트웨어를 실제 창고로 옮기는 중. 설치 로봇 9,000대 이상, 누적 로봇 피킹 15억 건 이상이라고 밝힘.",
+    "tags": [
+      "도입",
+      "DHL",
+      "오케스트레이션"
+    ],
+    "title": "DHL Supply Chain, 적응형 로봇·AI 오케스트레이션 현장 시범 운영",
+    "url": "https://roboticsandautomationnews.com/2026/11/15/dhl-supply-chain-pilots-adaptive-robotics-and-ai-orchestration-in-warehouse-operations/107189/"
+  },
+  {
+    "id": "n-20261113-tirobotics-kaist",
+    "date": "2026-11-13",
+    "section": "company",
+    "source": "로봇신문",
+    "summary": "피지컬 AI 표준화 얼라이언스 구축과 실증, 해외 진출 기반 마련을 위해 협력하기로 함. 티로보틱스는 KAIST 실증 플랫폼에서 제조·물류용 AMR과 휴머노이드를 시험 중.",
+    "tags": [
+      "국내",
+      "제휴",
+      "티로보틱스"
+    ],
+    "title": "티로보틱스, KAIST 제조피지컬AI연구소와 MOU",
+    "url": "https://www.irobotnews.com/news/articleView.html?idxno=49580"
+  },
+  {
+    "id": "n-20261112-amr-market-rm",
+    "date": "2026-11-12",
+    "section": "industry",
+    "source": "GlobeNewswire (Research and Markets)",
+    "summary": "2025년 44.9억 달러였던 AMR 시장이 2026~2031년 연평균 15.31% 성장해 105.6억 달러에 이를 것으로 추정. AI 내비게이션과 창고 자동화 수요를 주요 동력으로 꼽음.",
+    "tags": [
+      "시장",
+      "시장전망"
+    ],
+    "title": "Research and Markets: AMR 시장 2031년 105.6억 달러 전망",
+    "url": "https://www.globenewswire.com/news-release/2026/11/12/3401864/28124/en/autonomous-mobile-robot-market-share-trends-and-growth-forecast-2026-2031-ai-navigation-and-warehouse-automation-propel-15-31-cagr-to-usd-10-56-billion.html"
+  },
+  {
+    "id": "n-20261111-hikrobot-cemat",
+    "date": "2026-11-11",
+    "section": "company",
+    "source": "RobotHOT",
+    "summary": "0.6m 통로를 다니는 저상형 AMR과 지게차형 이동로봇의 교차로 협조 운행, 최대 3톤·3.5m/s 팔레트 로봇 등 신제품을 선보임. 신형 스태커는 이전 세대보다 주행 50%, 하강 100% 빨라졌다고 밝힘.",
+    "tags": [
+      "전시",
+      "CeMAT ASIA",
+      "자율지게차"
+    ],
+    "title": "Hikrobot, CeMAT ASIA 2026에서 AMR·팔레트 로봇 신제품 대거 전시",
+    "url": "https://www.robothot.com/hikrobot-debuts-embodied-intelligent-manufacturing-and-product-matrix-at-cemat-asia-2026"
+  },
+  {
+    "id": "n-20261111-hangcha-lingtra",
+    "date": "2026-11-11",
+    "section": "company",
+    "source": "PR Newswire (HANGCHA 보도자료)",
+    "summary": "자체 산업용 임바디드 AI 모델로 주변과 작업을 해석하는 자율 지게차 5종을 글로벌 딜러 콘퍼런스에서 공개. 시연에서 팔레트 14개를 약 20분 만에 트럭에 상차했고, 2030년 가동 목표의 지능형 지게차 공장에 20억 위안 이상을 투입할 계획.",
+    "tags": [
+      "제품",
+      "자율지게차",
+      "중국"
+    ],
+    "title": "항차(HANGCHA), 자율 지게차 'LINGTRA AI-Fork' 5종 공개",
+    "url": "https://www.prnewswire.com/news-releases/hangcha-unveils-lingtra-ai-fork-robots-at-global-dealers-conference-charts-2030-vision-302936600.html"
+  },
+  {
+    "id": "n-20261111-geekplus-autonomy",
+    "date": "2026-11-11",
+    "section": "company",
+    "source": "GlobeNewswire (Geekplus 보도자료)",
+    "summary": "AMR 포트폴리오와 RMS·WES 기반 창고 운영 소프트웨어에 작업 배정·경로·교통을 맡는 AI 에이전트를 결합해 무인 상시 운영을 목표로 하는 장기 계획. 7년 연속 AMR 점유율 1위, 40여 개국 도입을 내세움.",
+    "tags": [
+      "제품",
+      "Geekplus",
+      "플릿 오케스트레이션"
+    ],
+    "title": "Geekplus, '24/7 창고 자율운영' 로드맵 발표",
+    "url": "https://globenewswire.com/news-release/2026/11/11/3400494/0/en/geek-unveils-24-7-warehouse-autonomy-plan-to-advance-self-optimizing-around-the-clock-operation.html"
+  },
+  {
+    "id": "n-20261013-symbotic-cellumation",
+    "date": "2026-10-13",
+    "section": "company",
+    "source": "Plant Automation Technology",
+    "summary": "차세대 소터 기술 확보. Fox Robotics(자율 지게차) 인수에 이은 확장.",
+    "tags": [
+      "인수"
+    ],
+    "title": "Symbotic, 분류 기술 기업 cellumation 인수",
+    "url": "https://www.plantautomation-technology.com/index.php/news/symbotic-announces-acquisition-of-cellumation"
+  },
+  {
+    "id": "n-20261009-vecna-caseflow",
+    "date": "2026-10-09",
+    "section": "company",
+    "source": "Robotics 24/7",
+    "summary": "여러 현장 배치에서 측정 가능한 성과를 냈다고 발표.",
+    "tags": [
+      "제품"
+    ],
+    "title": "Vecna Robotics, 케이스 피킹 플랫폼 CaseFlow 배치 성과 공개",
+    "url": "https://www.robotics247.com/topic/category/mobile-robots/P20"
+  },
+  {
+    "id": "n-20261006-exotec",
+    "date": "2026-10-06",
+    "section": "company",
+    "source": "Robotics 24/7",
+    "summary": "오후 5시 이전 주문의 익일 오전 배송을 보장.",
+    "tags": [
+      "도입"
+    ],
+    "title": "First Supply 신규 센터에 Exotec Skypod 도입",
+    "url": "https://www.robotics247.com/topic/category/mobile-robots/P20"
+  },
+  {
+    "id": "n-202610-fort",
+    "date": "2026-10",
+    "section": "company",
+    "source": "Robotics 24/7 October Recap",
+    "summary": "Tiger Global, Mark Cuban Companies 주도. 로봇 안전 제어 분야.",
+    "tags": [
+      "투자",
+      "안전"
+    ],
+    "title": "FORT Robotics, 2,000만 달러 투자 유치",
+    "url": "https://www.robotics247.com/podcast/october-2026-robotics-recap"
+  },
+  {
+    "id": "n-20260910-vecna",
+    "date": "2026-09-10",
+    "section": "company",
+    "source": "Modern Materials Handling",
+    "summary": "배치 인력 확충과 도크투도크 자동화 기술 개발에 투입.",
+    "tags": [
+      "투자"
+    ],
+    "title": "Vecna Robotics, 3,100만 달러 투자 유치",
+    "url": "https://www.mmh.com/article/vecna_robotics_raises_31_million_in_new_funding"
+  },
+  {
+    "id": "n-20260716-abb",
+    "date": "2026-07-16",
+    "section": "company",
+    "source": "Forklift Action",
+    "summary": "",
+    "tags": [
+      "제품"
+    ],
+    "title": "ABB, 신규 AMR로 포트폴리오 확장",
+    "url": "https://www.forkliftaction.com/news/amazon-unveils-next-gen-proteus-amr.aspx?n=34453"
+  },
+  {
+    "id": "n-20260626-iso3691",
+    "date": "2026-06-26",
+    "section": "industry",
+    "source": "DIN Media",
+    "summary": "8월 26일까지 의견 접수, DIS 투표는 9월 10일 종료. AGV·AMR·bots를 적용 대상 예시로 명시.",
+    "tags": [
+      "표준",
+      "안전"
+    ],
+    "title": "ISO 3691-4 개정안(prEN ISO 3691-4:2026) 공개 의견조회 시작",
+    "url": "https://www.din.de/en/wdc-beuth:din21:403328611"
+  },
+  {
+    "id": "n-20260616-raymond",
+    "date": "2026-06-16",
+    "section": "company",
+    "source": "Reliable",
+    "summary": "Toyota Material Handling North America 계열 Raymond의 자율 리프트 트럭 전략.",
+    "tags": [
+      "제휴",
+      "자율지게차"
+    ],
+    "title": "Raymond, Third Wave Automation과 자율 지게차 기술 제휴",
+    "url": "https://reliamag.com/topics/guides/best-autonomous-mobile-robots-forklifts"
+  },
+  {
+    "id": "n-20260604-proteus",
+    "date": "2026-06-04",
+    "section": "company",
+    "source": "The Next Web",
+    "summary": "도크 구역에 한정되던 1세대와 달리 센터 전체에서 작업. 유럽 물류망 100억 유로 투자의 일부이며 유럽 배치는 2027년 상반기 예정.",
+    "tags": [
+      "제품",
+      "LLM"
+    ],
+    "title": "Amazon, 일상어 지시를 이해하는 차세대 Proteus 공개",
+    "url": "https://thenextweb.com/news/amazon-proteus-robot-europe-investment"
+  },
+  {
+    "id": "n-20260507-geekplus",
+    "date": "2026-05-07",
+    "section": "company",
+    "source": "Robotics 24/7",
+    "summary": "",
+    "tags": [
+      "제휴"
+    ],
+    "title": "Geekplus–Mindugar, 중남미 창고 자동화 제휴",
+    "url": "https://www.robotics247.com/topic/category/logistics/P180"
+  },
+  {
+    "id": "n-202605-locus-nexera",
+    "date": "2026-05",
+    "section": "company",
+    "source": "Supply Chain 24/7",
+    "summary": "",
+    "tags": [
+      "인수"
+    ],
+    "title": "Locus Robotics, 로봇 피킹 기업 Nexera Robotics 인수",
+    "url": "https://www.supplychain247.com/article/locus-robotics-acquires-nexera-warehouse-picking/symbotic"
+  },
+  {
+    "id": "n-20260420-vda5050",
+    "date": "2026-04-20",
+    "section": "industry",
+    "source": "VDA 보도자료",
+    "summary": "VDMA와 VDA가 발표. 다양한 이동로봇과 상위 관제를 하나로 묶는 '툴킷'을 지향하며 GitHub에 오픈소스로 공개.",
+    "tags": [
+      "표준"
+    ],
+    "title": "VDA 5050 3.0 공식 발행: 자유주행 이동로봇 첫 반영",
+    "url": "https://www.vda.de/en/press/press-releases/2026/260421_PM_VDA_5050_EN"
+  },
+  {
+    "id": "n-20260415-skild-zebra",
+    "date": "2026-04-15",
+    "section": "company",
+    "source": "Zebra Technologies 보도자료",
+    "summary": "Symmetry Fulfillment 오케스트레이션 플랫폼 포함. Zebra는 2025년 12월 로봇 사업 철수를 발표했었음.",
+    "tags": [
+      "인수",
+      "파운데이션 모델"
+    ],
+    "title": "Skild AI, Zebra 로보틱스 사업부(구 Fetch) 인수",
+    "url": "https://www.zebra.com/us/en/about-zebra/newsroom/press-releases/2026/skild-ai-acquires-zebra-technologies--robotics-automation-busine.html"
+  },
+  {
+    "id": "n-20260401-txr",
+    "date": "2026-04-01",
+    "section": "company",
+    "source": "딜사이트",
+    "summary": "전기차 배터리 교체 공정용 메카넘휠 AMR. 현대위아 중심이던 그룹 공급망에 진입.",
+    "tags": [
+      "국내",
+      "수주"
+    ],
+    "title": "티엑스알로보틱스, 현대차 美 앨라배마 공장 AMR 수주",
+    "url": "https://dealsite.co.kr/articles/159410"
+  },
+  {
+    "id": "n-20260401-toyota",
+    "date": "2026-04-01",
+    "section": "company",
+    "source": "Reliable",
+    "summary": "Bastian Solutions, Vanderlande 등 물류 자동화 계열사를 통합.",
+    "tags": [
+      "조직"
+    ],
+    "title": "Toyota Industries, Toyota Automated Logistics 출범",
+    "url": "https://reliamag.com/topics/guides/best-autonomous-mobile-robots-forklifts"
+  },
+  {
+    "id": "n-20260313-twinny",
+    "date": "2026-03-13",
+    "section": "company",
+    "source": "산업일보",
+    "summary": "코스닥 상장 추진 본격화.",
+    "tags": [
+      "국내",
+      "투자"
+    ],
+    "title": "트위니, 204억 원 시리즈 C 유치",
+    "url": "https://kidd.co.kr/news/245256"
+  },
+  {
+    "id": "n-20260304-aw2026",
+    "date": "2026-03-04",
+    "section": "industry",
+    "source": "헬로티",
+    "summary": "500여 개사 참가. 현대무벡스 저상형 AGV·이송 AMR, 티엑스알로보틱스 AI 피스피킹 로봇 등.",
+    "tags": [
+      "국내",
+      "전시"
+    ],
+    "title": "Automation World 2026 개막: 이동로봇·군집 제어 전시",
+    "url": "https://www.hellot.net/news/article.html?no=111269"
+  },
+  {
+    "id": "n-20260221-brightpick",
+    "date": "2026-02-21",
+    "section": "company",
+    "source": "Robotics 24/7",
+    "summary": "100대 이상 배치.",
+    "tags": [
+      "도입"
+    ],
+    "title": "Brightpick, NAPA와 제휴해 자동차 부품 물류 진출",
+    "url": "https://www.robotics247.com/topic/tag/Autonomous_Mobile_Robots/P40"
+  },
+  {
+    "id": "n-20260209-market",
+    "date": "2026-02-09",
+    "section": "industry",
+    "source": "MarketsandMarkets",
+    "summary": "2026년 27.5억 달러에서 연평균 14.4% 성장. 3PL 물류가 가장 빠르게 성장, 북미 점유율 37.3%(2025).",
+    "tags": [
+      "시장"
+    ],
+    "title": "MarketsandMarkets: AMR 시장 2032년 70.7억 달러 전망",
+    "url": "https://www.marketsandmarkets.com/Market-Reports/autonomous-mobile-robots-market-107280537.html"
+  },
+  {
+    "id": "n-20260124-botsync",
+    "date": "2026-01-24",
+    "section": "company",
+    "source": "Robotics 24/7",
+    "summary": "AMR·오케스트레이션 확장과 제품 개발.",
+    "tags": [
+      "투자"
+    ],
+    "title": "Botsync, 시리즈 A 추가 투자 유치",
+    "url": "https://www.robotics247.com/topic/tag/Autonomous_Mobile_Robots/P40"
+  },
+  {
+    "id": "n-20260112-locus-radial",
+    "date": "2026-01-12",
+    "section": "company",
+    "source": "Robotics 24/7",
+    "summary": "Radial 물류망에서 LocusBot 300대 운영.",
+    "tags": [
+      "도입"
+    ],
+    "title": "Locus Robotics–Radial, 누적 2,500만 피킹 달성",
+    "url": "https://www.robotics247.com/topic/tag/Autonomous_Mobile_Robots/P40"
+  }
+]

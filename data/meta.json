@@ -1,0 +1,35 @@
+{
+  "featured": {
+    "body": "AGV 중심이던 관제 인터페이스가 자유주행 이동로봇의 경로 공유, 존 기반 조정까지 다루게 됐습니다. ISO 3691-4 개정안도 9월 DIS 투표를 마쳐, 2026년은 통신과 안전 양쪽 표준이 함께 바뀌는 해입니다.",
+    "label": "표준 · 2026년 3월 발행",
+    "title": "VDA 5050 3.0: 자유주행 AMR까지 품은 플릿 통신 표준",
+    "url": "https://www.vda.de/en/press/press-releases/2026/260421_PM_VDA_5050_EN"
+  },
+  "log": [
+    {
+      "date": "2026-11-16",
+      "text": "논문 6편, 뉴스 6건, 기업 4곳(신규 3·갱신 1), 행사 1건 갱신 — 비동기 MAPF(LSRP*), 산업용 이종 플릿 체계적 리뷰, 항차·Hikrobot 자율 지게차, Geekplus 자율운영 로드맵, 티로보틱스–KAIST MOU 등."
+    },
+    {
+      "date": "2026-11-15",
+      "text": "사이트 개설. 논문 32편, 기업 25곳, 표준 8건, 오픈소스·벤치마크 11건, 뉴스 21건, 행사 8건 초기 등록."
+    }
+  ],
+  "market": [
+    {
+      "base": "2026 · 27.5억$",
+      "cagr": "14.4%",
+      "forecast": "2032 · 70.7억$",
+      "source": "MarketsandMarkets",
+      "url": "https://www.marketsandmarkets.com/Market-Reports/autonomous-mobile-robots-market-107280537.html"
+    },
+    {
+      "base": "2025 · 30.4억$",
+      "cagr": "19.15%",
+      "forecast": "2034 · 147.1억$",
+      "source": "Polaris Market Research",
+      "url": "https://www.polarismarketresearch.com//press-releases/autonomous-mobile-robot-market"
+    }
+  ],
+  "updated": "2026-11-16"
+}

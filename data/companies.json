@@ -1,0 +1,284 @@
+[
+  {
+    "id": "tirobotics",
+    "country": "KR",
+    "date": "2026-11-13",
+    "latest": "KAIST 제조피지컬AI연구소와 피지컬 AI 실증·표준화 협력 MOU 체결.",
+    "name": "티로보틱스 (T-Robotics)",
+    "segment": "제조·물류 AMR",
+    "summary": "디스플레이 공정용 진공로봇 기술을 바탕으로 AMR과 스마트팩토리 사업을 넓히는 국내 로봇 제조사.",
+    "url": "https://www.irobotnews.com/news/articleView.html?idxno=49580"
+  },
+  {
+    "id": "hikrobot",
+    "country": "CN",
+    "date": "2026-11-11",
+    "latest": "CeMAT ASIA 2026에서 협조 운행 AMR과 3톤급 팔레트 로봇 등 신제품 전시.",
+    "name": "Hikrobot",
+    "segment": "물류 AMR·팔레트 로봇",
+    "summary": "저상형 AMR, 지게차형·스태커형 이동로봇, 고밀도 토트 저장 로봇까지 갖춘 중국 물류 로봇 기업.",
+    "url": "https://www.robothot.com/hikrobot-debuts-embodied-intelligent-manufacturing-and-product-matrix-at-cemat-asia-2026"
+  },
+  {
+    "id": "hangcha",
+    "country": "CN",
+    "date": "2026-11-11",
+    "latest": "자율 지게차 LINGTRA AI-Fork 5종 공개, 지능형 지게차 신공장 투자 계획 발표.",
+    "name": "항차 (HANGCHA)",
+    "segment": "지게차·자율지게차",
+    "summary": "연 33만 대 이상을 파는 중국 지게차 제조사로, 자체 임바디드 AI 모델 기반 자율 지게차 라인업을 키우는 중.",
+    "url": "https://www.prnewswire.com/news-releases/hangcha-unveils-lingtra-ai-fork-robots-at-global-dealers-conference-charts-2030-vision-302936600.html"
+  },
+  {
+    "id": "geekplus",
+    "country": "CN",
+    "date": "2026-11-11",
+    "latest": "AMR과 AI 에이전트 기반 운영 소프트웨어를 묶은 '24/7 창고 자율운영' 로드맵 발표.",
+    "name": "Geekplus",
+    "segment": "창고 로봇·G2P",
+    "summary": "선반 이송형 AMR과 상품-작업자(G2P) 시스템.",
+    "url": "https://globenewswire.com/news-release/2026/11/11/3400494/0/en/geek-unveils-24-7-warehouse-autonomy-plan-to-advance-self-optimizing-around-the-clock-operation.html"
+  },
+  {
+    "id": "symbotic",
+    "country": "US",
+    "date": "2026-10-13",
+    "latest": "자율 지게차 기업 Fox Robotics 인수에 이어, 2026년 10월 분류(sortation) 기술 기업 cellumation 인수.",
+    "name": "Symbotic",
+    "segment": "창고 자동화 시스템",
+    "summary": "대형 유통사 창고에 로봇 플릿 기반 자동화 시스템을 공급. MIT와 lifelong MAPF 공동연구(RL-RH-PP) 진행.",
+    "url": "https://www.plantautomation-technology.com/index.php/news/symbotic-announces-acquisition-of-cellumation"
+  },
+  {
+    "id": "exotec",
+    "country": "FR",
+    "date": "2026-10-06",
+    "latest": "First Supply 신규 물류센터에 Skypod 도입, 오후 5시 전 주문 익일 오전 배송.",
+    "name": "Exotec",
+    "segment": "큐브형 ASRS 로봇",
+    "summary": "선반을 오르내리는 Skypod 로봇 시스템.",
+    "url": "https://www.robotics247.com/topic/category/mobile-robots/P20"
+  },
+  {
+    "id": "fort-robotics",
+    "country": "US",
+    "date": "2026-10",
+    "latest": "Tiger Global, Mark Cuban Companies 주도로 2,000만 달러 투자 유치.",
+    "name": "FORT Robotics",
+    "segment": "로봇 안전 제어",
+    "summary": "무선 비상정지·안전 통신 장치. 2025년 로봇 제어용 장거리 블루투스 출시.",
+    "url": "https://www.robotics247.com/podcast/october-2026-robotics-recap"
+  },
+  {
+    "id": "vecna-robotics",
+    "country": "US",
+    "date": "2026-09-10",
+    "latest": "3,100만 달러 투자 유치. 배치 인력 확충과 도크투도크 신기술 개발에 사용.",
+    "name": "Vecna Robotics",
+    "segment": "자율 팔레트 이송",
+    "summary": "도크투도크 팔레트 이송 자동화와 케이스 피킹 플랫폼 CaseFlow.",
+    "url": "https://www.mmh.com/article/vecna_robotics_raises_31_million_in_new_funding"
+  },
+  {
+    "id": "abb-robotics",
+    "country": "CH",
+    "date": "2026-07-16",
+    "latest": "AMR 신제품으로 포트폴리오 확장.",
+    "name": "ABB Robotics",
+    "segment": "산업용 로봇·AMR",
+    "summary": "MarketsandMarkets가 OMRON과 함께 AMR 시장 선도 기업으로 분류. 2026년 3월 Skild Brain 탑재 계획 발표.",
+    "url": "https://www.forkliftaction.com/news/amazon-unveils-next-gen-proteus-amr.aspx?n=34453"
+  },
+  {
+    "id": "third-wave",
+    "country": "US",
+    "date": "2026-06-16",
+    "latest": "Toyota Material Handling North America 계열 Raymond와 기술 제휴.",
+    "name": "Third Wave Automation",
+    "segment": "자율 지게차",
+    "summary": "지게차급 차체에 자율주행을 얹은 자율 리프트 트럭.",
+    "url": "https://reliamag.com/topics/guides/best-autonomous-mobile-robots-forklifts"
+  },
+  {
+    "id": "ziorobotics",
+    "country": "KR",
+    "date": "2026-06-10",
+    "latest": "스마트테크 코리아 2026(코엑스, 6월 10~12일) 로봇테크쇼 참가.",
+    "name": "지오로보틱스 (ZioRobotics)",
+    "segment": "모듈형 AMR",
+    "summary": "모듈형 자율이동로봇과 지능형 물류 자동화 솔루션.",
+    "url": "https://hellot.net/news/tag_list_all.html?tag=AMR"
+  },
+  {
+    "id": "amazon-robotics",
+    "country": "US",
+    "date": "2026-06-04",
+    "latest": "차세대 Proteus 공개. 작업자가 일상어로 지시하면 센터 전체를 돌며 작업을 수행하며, 유럽 배치는 2027년 상반기 예정.",
+    "name": "Amazon Robotics",
+    "segment": "자체 운영 플릿",
+    "summary": "아마존 물류센터 전용 로봇 개발 조직. 2022년 첫 완전자율 AMR Proteus를 공개했고 현재 미국 25개 센터의 도크 구역에서 400kg 카트를 운반.",
+    "url": "https://thenextweb.com/news/amazon-proteus-robot-europe-investment"
+  },
+  {
+    "id": "locus-robotics",
+    "country": "US",
+    "date": "2026-05",
+    "latest": "로봇 피킹 기업 Nexera Robotics 인수.",
+    "name": "Locus Robotics",
+    "segment": "피킹 AMR",
+    "site": "https://locusrobotics.com",
+    "summary": "작업자 협업형 주문 피킹 AMR. Radial 물류망에서 LocusBot 300대로 누적 2,500만 건 피킹 달성(2026년 1월).",
+    "url": "https://www.supplychain247.com/article/locus-robotics-acquires-nexera-warehouse-picking/symbotic"
+  },
+  {
+    "id": "skild-ai",
+    "country": "US",
+    "date": "2026-04-15",
+    "latest": "Zebra Technologies 로보틱스 사업부(구 Fetch Robotics)와 Symmetry Fulfillment 오케스트레이션 플랫폼 인수. Zebra는 현금과 Skild 지분을 받음.",
+    "name": "Skild AI",
+    "segment": "로봇 파운데이션 모델",
+    "site": "https://skild.ai",
+    "summary": "하나의 모델로 여러 로봇 형태를 제어하는 Skild Brain 개발. 2026년 1월 14억 달러 시리즈 C.",
+    "url": "https://www.zebra.com/us/en/about-zebra/newsroom/press-releases/2026/skild-ai-acquires-zebra-technologies--robotics-automation-busine.html"
+  },
+  {
+    "id": "txr-robotics",
+    "country": "KR",
+    "date": "2026-04-01",
+    "latest": "현대차 미국 앨라배마 공장 전기차 배터리 교체 공정용 AMR 수주. 그룹 미국 거점 첫 공급.",
+    "name": "티엑스알로보틱스 (TXR Robotics)",
+    "segment": "메카넘휠 AMR",
+    "summary": "국내에서 메카넘휠 AMR을 만드는 유일한 기업이라고 밝힘. 현대위아에 AMR·AGV 풀라인업을 공급하고 AW 2026에서 AI 피스피킹 로봇 공개.",
+    "url": "https://dealsite.co.kr/articles/159410"
+  },
+  {
+    "id": "toyota-automated-logistics",
+    "country": "JP",
+    "date": "2026-04-01",
+    "latest": "2026년 4월 1일 출범.",
+    "name": "Toyota Automated Logistics",
+    "segment": "물류 자동화 통합",
+    "summary": "Toyota Industries가 Bastian Solutions, Vanderlande 등 자동화 계열사를 묶어 새로 세운 조직.",
+    "url": "https://reliamag.com/topics/guides/best-autonomous-mobile-robots-forklifts"
+  },
+  {
+    "id": "hyundai-wia",
+    "country": "KR",
+    "date": "2026-04",
+    "latest": "",
+    "name": "현대위아",
+    "segment": "제조 물류 AMR",
+    "summary": "현대차그룹 싱가포르 글로벌혁신센터, 현대모비스 미국 앨라배마·조지아 공장 등 그룹 주요 거점에 AMR 공급.",
+    "url": "https://dealsite.co.kr/articles/159410"
+  },
+  {
+    "id": "bluebotics",
+    "country": "CH",
+    "date": "2026-04",
+    "latest": "",
+    "name": "BlueBotics",
+    "segment": "내비게이션 솔루션",
+    "summary": "AGV 제조사에 공급하는 자율주행 기술 ANT. VDA 5050 해설 자료를 꾸준히 갱신.",
+    "url": "https://bluebotics.com/blog/vda-5050-explained-agv-communication-standard"
+  },
+  {
+    "id": "idealworks",
+    "country": "DE",
+    "date": "2026-03-19",
+    "latest": "VDA 5050 3.0.0이 2026년 2월 17일 VDMA·VDA 채택 후 정식 발행되었다고 발표.",
+    "name": "idealworks",
+    "segment": "AMR·플릿 관리",
+    "summary": "VDA 5050 3.0.0 개발에 핵심 참여한 AMR·오케스트레이션 기업.",
+    "url": "https://www.idealworks.com/news/vda5050-300-release-march-2026"
+  },
+  {
+    "id": "twinny",
+    "country": "KR",
+    "date": "2026-03-13",
+    "latest": "204억 원 규모 시리즈 C 유치, 코스닥 IPO 추진.",
+    "name": "트위니 (Twinny)",
+    "segment": "물류 AMR",
+    "summary": "3D 라이다 기반 위치추정 기술의 '나르고' 오더피킹 AMR, 주행·관제 통합 솔루션 TCS. 컬리 평택센터 실증, LX판토스와 협약.",
+    "url": "https://kidd.co.kr/news/245256"
+  },
+  {
+    "id": "hyundai-movex",
+    "country": "KR",
+    "date": "2026-03-04",
+    "latest": "AW 2026에서 저상형 AGV와 이송 AMR 전시.",
+    "name": "현대무벡스",
+    "segment": "물류 자동화",
+    "summary": "저상형 AGV와 이송용 AMR, 군집 제어 기반 물류 자동화.",
+    "url": "https://www.hellot.net/news/article.html?no=111269"
+  },
+  {
+    "id": "yujin-robot",
+    "country": "KR",
+    "date": "2026-03",
+    "latest": "AW 2026 참가.",
+    "name": "유진로봇",
+    "segment": "AMR 플랫폼",
+    "summary": "라이다로 지도를 만들고 물품을 배송하는 AMR. 자사 AMR에 타사 로봇팔을 통합 운용하는 플랫폼 전략 추진.",
+    "url": "https://stock.pstatic.net/stock-research/industry/62/20260316_industry_732008000.pdf"
+  },
+  {
+    "id": "brightpick",
+    "country": "SK",
+    "date": "2026-02-21",
+    "latest": "NAPA와 제휴해 자동차 부품 시장 진입, 100대 이상 배치.",
+    "name": "Brightpick",
+    "segment": "AI 피킹 로봇",
+    "summary": "AMR 위에 피킹 팔을 얹은 자율 주문처리 로봇.",
+    "url": "https://www.robotics247.com/topic/tag/Autonomous_Mobile_Robots/P40"
+  },
+  {
+    "id": "omron",
+    "country": "JP",
+    "date": "2026-02",
+    "latest": "",
+    "name": "OMRON",
+    "segment": "모바일 로봇 플랫폼",
+    "summary": "MarketsandMarkets가 ABB와 함께 시장점유율·제품 범위 기준 선도 기업으로 분류.",
+    "url": "https://www.marketsandmarkets.com/Market-Reports/autonomous-mobile-robots-market-107280537.html"
+  },
+  {
+    "id": "botsync",
+    "country": "SG",
+    "date": "2026-01-24",
+    "latest": "시리즈 A 추가 투자 유치.",
+    "name": "Botsync",
+    "segment": "AMR·오케스트레이션",
+    "summary": "AMR과 다중 로봇 오케스트레이션 소프트웨어.",
+    "url": "https://www.robotics247.com/topic/tag/Autonomous_Mobile_Robots/P40"
+  },
+  {
+    "id": "seegrid",
+    "country": "US",
+    "date": "2026",
+    "latest": "",
+    "name": "Seegrid",
+    "segment": "자율 리프트·토우",
+    "summary": "팔레트 리프트와 토우 트랙터에 자율주행을 적용.",
+    "url": "https://reliamag.com/topics/guides/best-autonomous-mobile-robots-forklifts"
+  },
+  {
+    "id": "mir-teradyne",
+    "country": "DK",
+    "date": "2026",
+    "latest": "",
+    "name": "MiR (Mobile Industrial Robots)",
+    "segment": "산업용 AMR",
+    "summary": "Teradyne 계열 AMR 제조사. MiR1350은 360° 커버 안전 레이저 스캐너 2개, MiR1200 팔레트 잭은 3D 카메라와 AI 팔레트 인식을 씀.",
+    "url": "https://reliamag.com/topics/guides/best-autonomous-mobile-robots-forklifts"
+  },
+  {
+    "id": "otto-rockwell",
+    "country": "CA",
+    "date": "2023-10",
+    "latest": "",
+    "name": "OTTO by Rockwell Automation",
+    "segment": "중량 AMR",
+    "summary": "Rockwell이 2023년 10월 Clearpath·OTTO Motors를 인수. OTTO 1200은 적재 1,200kg, 1.4m/s, 도킹 정밀도 ±10mm.",
+    "url": "https://www.supplychain247.com/topic/tag/Autonomous_Mobile_Robots/P135"
+  }
+]

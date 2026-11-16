@@ -1,0 +1,128 @@
+[
+  {
+    "id": "agv-expo-2027",
+    "deadlines": [],
+    "end": "2027-10-09",
+    "kind": "전시",
+    "location": "이탈리아 파르마",
+    "name": "AGV Expo 2027",
+    "note": "AGV·AMR 특화 전시. 2026년 10월 피아첸차 첫 회에 1,000명 이상 방문, 2027년은 GIS Expo와 동시 개최.",
+    "start": "2027-10-07",
+    "url": "https://roboticsandautomationnews.com/2026/11/15/agv-expo-attracts-more-than-1000-visitors-as-industrial-automation-gathers-pace/107142/"
+  },
+  {
+    "id": "iros-2027",
+    "deadlines": [
+      {
+        "date": "2027-03-01",
+        "label": "논문 제출 마감"
+      }
+    ],
+    "end": "2027-10",
+    "kind": "학회",
+    "location": "개최지는 공식 사이트 확인",
+    "name": "IROS 2027",
+    "note": "IEEE RAS 일정 기준 논문 마감만 확정. 개최 일정은 발표되면 갱신.",
+    "start": "2027-10",
+    "url": "https://www.ieee-ras.org/events/category/important-dates/"
+  },
+  {
+    "id": "case-2027",
+    "deadlines": [
+      {
+        "date": "2027-03-01",
+        "label": "논문 제출 마감"
+      }
+    ],
+    "end": "2027-08",
+    "kind": "학회",
+    "location": "개최지는 공식 사이트 확인",
+    "name": "IEEE CASE 2027",
+    "note": "자동화 과학·공학 학회. AGV 스케줄링·물류 자동화 논문이 많이 나옴.",
+    "start": "2027-08",
+    "url": "https://www.ieee-ras.org/events/category/important-dates/"
+  },
+  {
+    "id": "icra-2027",
+    "deadlines": [
+      {
+        "date": "2026-09-15",
+        "label": "논문 제출 마감"
+      },
+      {
+        "date": "2026-12-31",
+        "label": "저널 논문 ICRA 전환 마감"
+      },
+      {
+        "date": "2027-01-31",
+        "label": "채택 통보"
+      },
+      {
+        "date": "2027-03-05",
+        "label": "저자 등록"
+      }
+    ],
+    "end": "2027-05-28",
+    "kind": "학회",
+    "location": "서울 코엑스",
+    "name": "ICRA 2027",
+    "note": "IEEE RAS 대표 학회가 서울에서 열림. 현장 발표 필수(온라인 발표 없음).",
+    "start": "2027-05-24",
+    "url": "https://2027.ieee-icra.org/"
+  },
+  {
+    "id": "logimat-china-2027",
+    "deadlines": [],
+    "end": "2027-04-23",
+    "kind": "전시",
+    "location": "중국 선전 SZCEC",
+    "name": "LogiMAT China 2027",
+    "note": "",
+    "start": "2027-04-21",
+    "url": "https://www.logimat-messe.de/sites/default/files/newsdownloads/1_lm27_pm_kampagne_2027_0.pdf"
+  },
+  {
+    "id": "promat-2027",
+    "deadlines": [],
+    "end": "2027-04-21",
+    "kind": "전시",
+    "location": "미국 시카고 McCormick Place",
+    "name": "ProMat 2027",
+    "note": "MHI 주최 북미 최대 물류·공급망 전시. 이번 회차부터 3일로 단축.",
+    "start": "2027-04-19",
+    "url": "https://www.mmh.com/article/dates_set_for_promat_2027/ProMat"
+  },
+  {
+    "id": "logimat-2027",
+    "deadlines": [],
+    "end": "2027-03-18",
+    "kind": "전시",
+    "location": "독일 슈투트가르트 메세",
+    "name": "LogiMAT 2027",
+    "note": "유럽 최대 연례 인트라로지스틱스 전시. 2027 주제는 'MIND MEETS MACHINE – What's next?'.",
+    "start": "2027-03-16",
+    "url": "https://www.logimat-messe.de/en/node/77974"
+  },
+  {
+    "id": "logimat-india-2027",
+    "deadlines": [],
+    "end": "2027-02-10",
+    "kind": "전시",
+    "location": "인도 뭄바이",
+    "name": "LogiMAT India 2027",
+    "note": "",
+    "start": "2027-02-08",
+    "url": "https://www.logimat-messe.de/sites/default/files/newsdownloads/1_lm27_pm_kampagne_2027_0.pdf"
+  },
+  {
+    "id": "lorr-2026",
+    "deadlines": [],
+    "end": "2026-07-22",
+    "kind": "대회",
+    "location": "온라인 (AAMAS 2026 공동)",
+    "name": "League of Robot Runners 2026",
+    "note": "결과 발표 2026-08-07.",
+    "start": "2026-04-14",
+    "url": "https://groups.google.com/g/search-list/c/MeaSP9JAInk"
+  }
+]
