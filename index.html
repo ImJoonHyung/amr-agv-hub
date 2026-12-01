@@ -317,7 +317,7 @@ function coverSvg(n){
 }
 const relOk=p=>typeof p==="string"&&/^files\/[A-Za-z0-9_\-./]+$/.test(p)&&!p.includes("..");
 /* category cover images (files/covers); categories without one fall back to coverSvg */
-const COVER={"표준":["standard"],"투자":["investment"],"도입":["adoption"],"제품":["product-1","product-2"],"국내":["domestic"],"시장":["market"],"전시":["exhibition"],"인수":["acquisition"]};
+const COVER={"표준":["standard"],"투자":["investment"],"도입":["adoption"],"제품":["product"],"국내":["domestic"],"시장":["market"],"전시":["exhibition"],"인수":["acquisition"],"제휴":["partnership"],"조직":["organization"],"실적":["earnings"]};
 function coverImg(n){const c=COVER[kicker(n)];return c?"files/covers/"+c[hash(n.id||n.title)%c.length]+".jpg":"";}
 function imgSrc(n){return relOk(n.image)?n.image:(coverImg(n)||coverSvg(n));}
 function img(n,cls,eager){return `<img class="thumb ${cls||""}" src="${esc(imgSrc(n))}" alt="${esc(relOk(n.image)?(n.imageAlt||n.title):"")}" ${eager?"":'loading="lazy"'}>`;}
