@@ -1,5 +1,43 @@
 [
   {
+    "id": "arxiv-2611.30874",
+    "added": "2026-11-30",
+    "authors": "Federico Signorile, Raffaele Carli, Alessandro Bertogli, Roberto Olmi, Sven Koenig, Mariagrazia Dotoli",
+    "date": "2026-11",
+    "peer": false,
+    "summary": "실제 공장 AGV 로드맵처럼 촘촘하고 중복이 많은 그래프에서도 연속시간 MAPF를 쓸 수 있도록, 충돌을 미리 계산해 두는 문제 정의(AGV-MAPF_R-CTC)와 자식 노드 계획을 펼칠 때만 계산하는 Lazy-CPBS를 제안함. 표준 벤치마크와 디지털 트윈에서 가져온 산업 로드맵 모두에서 최적 해법보다 많은 대수를 다루며 가장 안정적인 속도·성공률 균형을 보였음.",
+    "title": "Bridging Continuous-Time MAPF and Industrial AGV Fleet Coordination with Lazy Priority-Based Search",
+    "topic": "mapf",
+    "url": "https://arxiv.org/abs/2611.30874",
+    "venue": "arXiv (cs.RO) · IEEE T-ITS 투고",
+    "year": 2026
+  },
+  {
+    "id": "arxiv-2611.33793",
+    "added": "2026-11-30",
+    "authors": "Dachuan Liu, Shizhe Zhao, Zhongqiang Ren",
+    "date": "2026-11",
+    "peer": false,
+    "summary": "여러 칸을 차지하는 대형 로봇이 서로 다른 속도로 비동기 이동하는 경우까지 LSRP*를 확장해, 완전성을 유지하면서 주어진 시간 안에 해 품질을 계속 높이는 계획기를 만듦. 최대 800대 실험에서 기존 방법보다 약 2배 많은 로봇을 처리했고, 동기식 대형 에이전트 계획기 대비 비용을 절반 수준으로 낮췄음.",
+    "title": "LSRP*-LA: Scalable and Anytime Multi-Agent Path Finding for Large Agents with Asynchronous Actions",
+    "topic": "mapf",
+    "url": "https://arxiv.org/abs/2611.33793",
+    "venue": "arXiv (cs.RO) · RA-L 투고",
+    "year": 2026
+  },
+  {
+    "id": "arxiv-2611.33880",
+    "added": "2026-11-30",
+    "authors": "Koshi Oishi, Seigo Ito",
+    "date": "2026-11",
+    "summary": "공개 지게차 데이터가 없는 상황에서, 매니퓰레이터 데이터로 사전학습된 VLA 모델을 시뮬레이션 9.38시간과 실제 시연 0.8시간만으로 지게차 하역 작업에 맞춤. 4가지 모델 변형으로 실제 72회 시험해, 실데이터가 전체의 약 8%뿐이어도 순차적 하역을 끝까지 수행할 수 있음을 보였음.",
+    "title": "Integration of Vision-Language-Action Control for Autonomous Forklift Unloading with Limited Real-World Data",
+    "topic": "percep",
+    "url": "https://arxiv.org/abs/2611.33880",
+    "venue": "SII 2027",
+    "year": 2026
+  },
+  {
     "id": "systems-14-1439",
     "added": "2026-11-16",
     "authors": "Jeonghyeon Kim, Junwoo Kim",

@@ -16,6 +16,7 @@ data/
   reports.json        산업동향 리포트 목록
   meta.json           갱신일(updated), 갱신 기록(log)
 files/reports/        리포트 PDF와 표지 이미지
+files/covers/         뉴스 분류별 기본 썸네일 (표준·투자·도입·제품·국내·시장·전시·인수)
 .nojekyll             Jekyll 처리 끄기
 ```
 

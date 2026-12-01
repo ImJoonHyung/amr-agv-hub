@@ -7,6 +7,14 @@
   },
   "log": [
     {
+      "date": "2026-11-30",
+      "text": "논문 3편, 기업소식 4건, 산업 동향 3건, 기업 3곳(신규 1·갱신 2), 행사 1건 갱신 — 산업 AGV 로드맵용 Lazy-CPBS, 대형 로봇 비동기 MAPF(LSRP*-LA), VLA 기반 자율 지게차 하역, Symbotic 첫 연간 흑자, 삼성전자 팹 AMR 도입 추진, IDTechEx 2046 전망, KOREA MAT 2027 등."
+    },
+    {
+      "date": "2026-11-23",
+      "text": "논문 3편, 기업소식 6건, 산업 동향 3건, 기업 6곳(신규 3·갱신 3), 행사 1건 갱신 — 비할당 에이전트 MAPF(FOCBS), Rockwell의 AGILOX 인수, 트위니 405대 계약, 제닉스로보틱스 수주, 이송·중량물 AMR 시장 전망, FCC 여파 전망 하향, RSS 2027 일정 등."
+    },
+    {
       "date": "2026-11-16",
       "text": "논문 6편, 뉴스 6건, 기업 4곳(신규 3·갱신 1), 행사 1건 갱신 — 비동기 MAPF(LSRP*), 산업용 이종 플릿 체계적 리뷰, 항차·Hikrobot 자율 지게차, Geekplus 자율운영 로드맵, 티로보틱스–KAIST MOU 등."
     },
@@ -31,5 +39,5 @@
       "url": "https://www.polarismarketresearch.com//press-releases/autonomous-mobile-robot-market"
     }
   ],
-  "updated": "2026-11-16"
+  "updated": "2026-11-30"
 }

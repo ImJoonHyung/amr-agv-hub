@@ -1,5 +1,16 @@
 [
   {
+    "id": "korea-mat-2027",
+    "deadlines": [],
+    "end": "2027-04-23",
+    "kind": "전시",
+    "location": "일산 킨텍스",
+    "name": "KOREA MAT 2027",
+    "note": "국내 대표 물류·운반 자동화 전시회. 주최 경연전람.",
+    "start": "2027-04-20",
+    "url": "https://www.globalexhibition.org/en/sub/exhibition_view.php?idx=22850"
+  },
+  {
     "id": "agv-expo-2027",
     "deadlines": [],
     "end": "2027-10-09",

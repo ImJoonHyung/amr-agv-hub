@@ -1,5 +1,99 @@
 [
   {
+    "id": "n-20261128-samsung-fab-amr",
+    "date": "2026-11-28",
+    "section": "company",
+    "source": "알파경제 (Investing.com 한국)",
+    "summary": "DS부문에 로봇 도입 전담팀이 생겨 부품 운반·소모품 교체·장비 점검 같은 남은 수작업을 AMR과 이동형 로봇팔로 대체할 계획이며, 연말 협력사 선정 후 2027년 평가, 2028년 투입 일정임. 2028~2030년 AMR 1,000대·이동형 로봇팔 200대를 기본 시나리오로 약 800억 원 수요가 추정됨.",
+    "tags": [
+      "국내",
+      "도입",
+      "반도체"
+    ],
+    "title": "삼성전자 DS, 반도체 팹 정비에 AMR·이동형 로봇팔 투입 추진",
+    "url": "https://kr.investing.com/news/stock-market-news/article-2192154"
+  },
+  {
+    "id": "n-20261126-latent-jacking-agv-market",
+    "date": "2026-11-26",
+    "section": "industry",
+    "source": "GlobeNewswire (Research and Markets)",
+    "summary": "선반·카트 밑으로 들어가 들어 올리는 잠입형(latent jacking) AGV·AMR 시장이 2026년 9.9억 달러에서 연평균 6.37% 커져 2032년 14.3억 달러가 될 것으로 봄. 고정 설비형 물류 장비를 유연한 플릿이 대체하는 흐름을 성장 요인으로 꼽았고 Geek+, Hikrobot, Quicktron 등을 다룸.",
+    "tags": [
+      "시장",
+      "시장전망"
+    ],
+    "title": "Research and Markets: 잠입 리프팅형 AGV·AMR 시장 2032년 14.3억 달러 전망",
+    "url": "https://www.globenewswire.com/news-release/2026/11/26/3410794/28124/en/global-latent-jacking-agvs-amrs-market-outlook-report-2026-2032-flexible-fleets-are-replacing-fixed-material-handling-infrastructure-in-suitable-workflows.html"
+  },
+  {
+    "id": "n-20261125-tirobotics-ford-energy",
+    "date": "2026-11-25",
+    "section": "company",
+    "source": "이투데이",
+    "summary": "포드 에너지로부터 AGV·공정 자동화·컨베이어를 잇따라 따내 누적 수주가 약 230억 원이 됐고, 2023~2025년 미국 EV 배터리 공장에 AMR 600대 이상을 공급한 이력이 있음. SK증권은 내년 연결 매출 983억 원, 영업이익 32억 원으로 흑자 전환을 예상함.",
+    "tags": [
+      "국내",
+      "수주",
+      "실적"
+    ],
+    "title": "SK증권 \"티로보틱스, 포드 에너지향 누적 230억 원 수주…내년 흑자 전환\"",
+    "url": "https://www.etoday.co.kr/news/view/2652559"
+  },
+  {
+    "id": "n-20261124-dexory-inspect",
+    "date": "2026-11-24",
+    "section": "company",
+    "source": "Robotics 24/7",
+    "summary": "자율 스캔 로봇이 이미 돌고 있는 창고에서 랙·팔레트 손상, 기울어진 적재물, 방화 통로(flue space) 침범 등을 자동으로 찾아 사진·위치와 함께 대시보드에 올려 줌. 표본 점검 대신 스캔 범위 전체를 매번 확인하는 방식이며 Maersk, Iron Mountain이 기존 안전 모니터링 고객임.",
+    "tags": [
+      "제품",
+      "재고스캔",
+      "안전"
+    ],
+    "title": "Dexory, 창고 안전·규정 점검 모듈 'DexoryView Inspect' 출시",
+    "url": "https://www.robotics247.com/article/dexory-launches-dexoryview-inspect-warehouse-safety-and-compliance-module"
+  },
+  {
+    "id": "n-20261124-forklift-market-autonomous",
+    "date": "2026-11-24",
+    "section": "industry",
+    "source": "GlobeNewswire (Research and Markets)",
+    "summary": "전체 지게차 시장이 2026년 1,017억 달러에서 연평균 6.7% 커져 2033년 1,600억 달러에 이를 것으로 추정함. 운용 방식별로는 자율 지게차가 가장 빠르게 늘고, 특히 5톤 미만 기종에서 도입이 활발할 것으로 봄.",
+    "tags": [
+      "시장",
+      "자율지게차"
+    ],
+    "title": "Research and Markets: 지게차 시장 2033년 1,600억 달러…자율 지게차가 최고 성장 부문",
+    "url": "https://www.globenewswire.com/news-release/2026/11/24/3409567/28124/en/global-forklift-market-size-share-and-revenue-forecast-to-2033-electric-and-autonomous-fleets-drive-6-7-cagr-unlocking-a-159-97-billion-opportunity.html"
+  },
+  {
+    "id": "n-20261123-symbotic-fy2026-results",
+    "date": "2026-11-23",
+    "section": "company",
+    "source": "Symbotic 실적 발표(SEC 8-K)",
+    "summary": "2026 회계연도 매출이 전년보다 25% 늘어난 28억 달러였고 순이익 1억 3,300만 달러로 처음 연간 흑자를 냈음. Walmart와 계약 범위를 넓혔으며 다음 분기 매출을 8억 500만~8억 2,500만 달러로 제시함.",
+    "tags": [
+      "실적",
+      "창고자동화"
+    ],
+    "title": "Symbotic, 첫 연간 흑자 달성…FY2026 매출 28억 달러",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001837240/000183724026000047/q4268-k_ex991.htm"
+  },
+  {
+    "id": "n-20261123-idtechex-mobile-robotics-2046",
+    "date": "2026-11-23",
+    "section": "industry",
+    "source": "Robotics & Automation News",
+    "summary": "물류용 이동로봇·자율주행차·드론 장비 매출이 향후 20년간 15배 넘게 늘어 2046년 연 2,336억 달러에 이를 것으로 내다봄. 사내물류와 모바일 피킹이 절반 이상을 차지하며, 기존 AGV보다 유닛로드 AMR과 중량물 AMV의 비중이 커질 것으로 봄.",
+    "tags": [
+      "시장",
+      "시장전망"
+    ],
+    "title": "IDTechEx: 물류 이동로봇·자율차·드론 시장 2046년 2,336억 달러 전망",
+    "url": "https://roboticsandautomationnews.com/2026/11/23/mobile-robotics-market-set-for-fifteen-fold-growth-as-autonomous-picking-expands/107508/"
+  },
+  {
     "id": "n-20261115-dhl-ai-orchestration",
     "date": "2026-11-15",
     "section": "company",

@@ -1,13 +1,23 @@
 [
   {
+    "id": "dexory",
+    "country": "GB",
+    "date": "2026-11-24",
+    "latest": "스캔 데이터로 랙 손상·적재 위험을 자동 탐지하는 안전·규정 점검 모듈 DexoryView Inspect 출시.",
+    "name": "Dexory",
+    "segment": "창고 재고 스캔 자율이동로봇",
+    "summary": "창고 통로를 자율 주행하며 랙을 스캔하는 로봇과 분석 플랫폼 DexoryView로 재고 위치·적재 상태를 디지털화하는 영국 기업.",
+    "url": "https://www.robotics247.com/article/dexory-launches-dexoryview-inspect-warehouse-safety-and-compliance-module"
+  },
+  {
     "id": "tirobotics",
     "country": "KR",
-    "date": "2026-11-13",
-    "latest": "KAIST 제조피지컬AI연구소와 피지컬 AI 실증·표준화 협력 MOU 체결.",
+    "date": "2026-11-25",
+    "latest": "포드 에너지향 누적 수주 약 230억 원, SK증권은 내년 연결 흑자 전환을 전망.",
     "name": "티로보틱스 (T-Robotics)",
     "segment": "제조·물류 AMR",
     "summary": "디스플레이 공정용 진공로봇 기술을 바탕으로 AMR과 스마트팩토리 사업을 넓히는 국내 로봇 제조사.",
-    "url": "https://www.irobotnews.com/news/articleView.html?idxno=49580"
+    "url": "https://www.etoday.co.kr/news/view/2652559"
   },
   {
     "id": "hikrobot",
@@ -42,12 +52,12 @@
   {
     "id": "symbotic",
     "country": "US",
-    "date": "2026-10-13",
-    "latest": "자율 지게차 기업 Fox Robotics 인수에 이어, 2026년 10월 분류(sortation) 기술 기업 cellumation 인수.",
+    "date": "2026-11-23",
+    "latest": "FY2026 매출 28억 달러(+25%), 순이익 1억 3,300만 달러로 첫 연간 흑자 달성.",
     "name": "Symbotic",
     "segment": "창고 자동화 시스템",
     "summary": "대형 유통사 창고에 로봇 플릿 기반 자동화 시스템을 공급. MIT와 lifelong MAPF 공동연구(RL-RH-PP) 진행.",
-    "url": "https://www.plantautomation-technology.com/index.php/news/symbotic-announces-acquisition-of-cellumation"
+    "url": "https://www.sec.gov/Archives/edgar/data/0001837240/000183724026000047/q4268-k_ex991.htm"
   },
   {
     "id": "exotec",
