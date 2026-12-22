@@ -1,5 +1,25 @@
 [
   {
+    "id": "mul-technologies",
+    "country": "US",
+    "date": "2026-12-16",
+    "latest": "MARC 5 카트 1대가 14개월간 4,290회 이송·1,750시간 가동한 운영 데이터를 공개함.",
+    "name": "MūL Technologies",
+    "segment": "자율 운반 카트 AMR",
+    "summary": "위스콘신주 메콴 기반으로, 공장 Wi-Fi나 별도 내비게이션 설비 없이 운행하는 MARC 시리즈 자율 카트를 만듦.",
+    "url": "https://globenewswire.com/news-release/2026/12/16/3422995/0/en/autonomous-mobile-robot-company-m%C5%ABl-technologies-shares-14-months-of-material-handling-data.html"
+  },
+  {
+    "id": "piezo-sonic",
+    "country": "JP",
+    "date": "2026-12-20",
+    "latest": "적재량 50kg, 최대 12cm 턱 통과가 가능한 Mighty-D4를 공개함.",
+    "name": "Piezo Sonic",
+    "segment": "실내외 AMR",
+    "summary": "자체 초음파 모터와 달 탐사 로버 기술을 바탕으로 턱·자갈길을 넘나드는 실내외 겸용 이동로봇 Mighty 시리즈를 개발함.",
+    "url": "https://www.irobotnews.com/news/articleView.html?idxno=50185"
+  },
+  {
     "id": "dexory",
     "country": "GB",
     "date": "2026-11-24",
@@ -42,12 +62,12 @@
   {
     "id": "geekplus",
     "country": "CN",
-    "date": "2026-11-11",
-    "latest": "AMR과 AI 에이전트 기반 운영 소프트웨어를 묶은 '24/7 창고 자율운영' 로드맵 발표.",
+    "date": "2026-12-19",
+    "latest": "덴마크 Coolshop에 P800 로봇 약 100대와 셔틀로 구성된 SkyCube 팔레트 자동화를 공급하며 유럽 첫 SkyCube 프로젝트를 확보함.",
     "name": "Geekplus",
     "segment": "창고 로봇·G2P",
     "summary": "선반 이송형 AMR과 상품-작업자(G2P) 시스템.",
-    "url": "https://globenewswire.com/news-release/2026/11/11/3400494/0/en/geek-unveils-24-7-warehouse-autonomy-plan-to-advance-self-optimizing-around-the-clock-operation.html"
+    "url": "https://roboticsandautomationnews.com/2026/12/19/coolshop-to-introduce-pallet-automation-system-with-geekplus-and-stl/109018/"
   },
   {
     "id": "symbotic",
@@ -132,13 +152,13 @@
   {
     "id": "locus-robotics",
     "country": "US",
-    "date": "2026-05",
-    "latest": "로봇 피킹 기업 Nexera Robotics 인수.",
+    "date": "2026-12-19",
+    "latest": "GXO의 네덜란드 리복 물류센터에 피킹·보충용 로봇 38대가 설치됨.",
     "name": "Locus Robotics",
     "segment": "피킹 AMR",
     "site": "https://locusrobotics.com",
     "summary": "작업자 협업형 주문 피킹 AMR. Radial 물류망에서 LocusBot 300대로 누적 2,500만 건 피킹 달성(2026년 1월).",
-    "url": "https://www.supplychain247.com/article/locus-robotics-acquires-nexera-warehouse-picking/symbotic"
+    "url": "https://roboticsandautomationnews.com/2026/12/19/gxo-installs-38-locus-robotics-robots-to-support-reeboks-european-operations/109083/"
   },
   {
     "id": "skild-ai",

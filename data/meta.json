@@ -7,6 +7,10 @@
   },
   "log": [
     {
+      "date": "2026-12-21",
+      "text": "논문 5편, 기업소식 5건, 산업 동향 4건, 기업 4곳(신규 2·갱신 2) 갱신 — 완전성을 갖춘 CBS*, LLM 기반 MAPF 적응(Refit)·가이던스 그래프 자동 탐색(AutoGGO), GXO–Locus 리복 유럽 센터, Coolshop–Geekplus SkyCube, 광양항 3-2단계 자동화부두(AGV 44대) 운영사 공모, 국토부 생활물류 기본계획(안), 中 로봇 식별코드 국가표준 등."
+    },
+    {
       "date": "2026-11-30",
       "text": "논문 3편, 기업소식 4건, 산업 동향 3건, 기업 3곳(신규 1·갱신 2), 행사 1건 갱신 — 산업 AGV 로드맵용 Lazy-CPBS, 대형 로봇 비동기 MAPF(LSRP*-LA), VLA 기반 자율 지게차 하역, Symbotic 첫 연간 흑자, 삼성전자 팹 AMR 도입 추진, IDTechEx 2046 전망, KOREA MAT 2027 등."
     },
@@ -39,5 +43,5 @@
       "url": "https://www.polarismarketresearch.com//press-releases/autonomous-mobile-robot-market"
     }
   ],
-  "updated": "2026-11-30"
+  "updated": "2026-12-21"
 }
